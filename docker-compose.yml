@@ -1,8 +1,8 @@
 volumes:
-  db_data_service: null
-  db_data_sync: null
-  db_data_lrs: null
-  kafka_storage: null
+  db_data_service:
+  db_data_sync:
+  db_data_lrs:
+  kafka_storage:
 services:
   kafka:
     image: apache/kafka:latest
